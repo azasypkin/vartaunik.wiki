@@ -2,4 +2,4 @@ Welcome to the Vartaunik wiki!
 
 Contents:
 
-* [[Components to try | components-try-list]]
+* [[Components to try | Components-try-list]]
